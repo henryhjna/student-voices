@@ -1,0 +1,11 @@
+# GitHub Pages public output. Keep recordings, private analysis, caches and credentials local.
+/*
+!/.gitignore
+!/index.html
+!/media/
+/media/*
+!/media/*.webp
+!/media/*.jpg
+!/media/*.png
+!/media/*.svg
+!/media/*.avif
