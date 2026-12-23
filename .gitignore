@@ -9,3 +9,7 @@
 !/media/*.png
 !/media/*.svg
 !/media/*.avif
+!/share/
+/share/*
+!/share/*.html
+!/share/*.jpg
