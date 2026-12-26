@@ -17,3 +17,5 @@
 /bundle/*
 !/bundle/*.js
 !/bundle/*.css
+!/sitemap.xml
+!/58277a00fc7a0245448d6d60059390e7.txt
