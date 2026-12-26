@@ -13,3 +13,7 @@
 /share/*
 !/share/*.html
 !/share/*.jpg
+!/bundle/
+/bundle/*
+!/bundle/*.js
+!/bundle/*.css
