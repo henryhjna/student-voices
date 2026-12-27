@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://henryhjna.github.io/student-voices/</loc>
-    <lastmod>2026-12-27T13:28:31+09:00</lastmod>
+    <lastmod>2026-12-27T17:26:48+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/ajou-20261223.html</loc>
@@ -538,7 +538,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/calendar.html</loc>
-    <lastmod>2026-12-27T13:28:31+09:00</lastmod>
+    <lastmod>2026-12-27T17:26:48+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-004b0041004900530054002db300c804.html</loc>
@@ -777,10 +777,6 @@
     <lastmod>2026-12-26T16:52:56+09:00</lastmod>
   </url>
   <url>
-    <loc>https://henryhjna.github.io/student-voices/share/campus-cc28c758acfcd559b300002dd3eccc9c.html</loc>
-    <lastmod>2026-12-26T16:52:56+09:00</lastmod>
-  </url>
-  <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-cd1dc2e0b300002dc0acb2f9.html</loc>
     <lastmod>2026-12-26T16:52:56+09:00</lastmod>
   </url>
@@ -802,10 +798,6 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-d55cad6dad50c6d0b300002dccadc8fc.html</loc>
-    <lastmod>2026-12-26T16:52:56+09:00</lastmod>
-  </url>
-  <url>
-    <loc>https://henryhjna.github.io/student-voices/share/campus-d55cad6dad50d1b5b300002dc758c655.html</loc>
     <lastmod>2026-12-26T16:52:56+09:00</lastmod>
   </url>
   <url>
@@ -1447,6 +1439,10 @@
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/cau-seoul-20261221-MivKaYpNqWuQ9982.html</loc>
     <lastmod>2026-12-26T16:52:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/cha-20261227.html</loc>
+    <lastmod>2026-12-27T17:26:48+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/dankook-20261222.html</loc>
@@ -6543,6 +6539,10 @@
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/khu-20261222-MurVGhA2AOnM9963.html</loc>
     <lastmod>2026-12-26T16:52:56+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/knut-uiwang-20261227.html</loc>
+    <lastmod>2026-12-27T17:26:48+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/konkuk-20261223.html</loc>
@@ -13550,7 +13550,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sources.html</loc>
-    <lastmod>2026-12-27T13:28:31+09:00</lastmod>
+    <lastmod>2026-12-27T17:26:48+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/uos-20261223.html</loc>
