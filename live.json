@@ -1,18 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-28T20:21:00+09:00",
+ "updated": "2026-12-28T20:24:00+09:00",
  "items": [
-  {
-   "name": "KAIST",
-   "campus": "대전",
-   "date": "2026-12-28 17:00",
-   "video": "BGdVX-lj2vg",
-   "state": "live",
-   "start": "2026-12-28T16:50:13+09:00",
-   "channel": "KAIST 방송국 VOK",
-   "embed": true,
-   "checked": "2026-12-28T20:12:00+09:00"
-  },
   {
    "name": "강원대",
    "campus": "강릉",
