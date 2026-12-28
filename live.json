@@ -1,17 +1,17 @@
 {
  "version": 1,
- "updated": "2026-12-29T03:54:03+09:00",
+ "updated": "2026-12-29T03:57:01+09:00",
  "items": [
   {
    "name": "강원대",
    "campus": "삼척·도계",
    "date": "2026-12-28 18:00",
-   "video": "lY34mG4oKOs",
-   "state": "replay",
-   "start": "2026-12-28T23:19:09+09:00",
+   "video": "EH-1wWODTZg",
+   "state": "live",
+   "start": "2026-12-29T03:49:35+09:00",
    "channel": "강원대학교 삼척ㆍ도계캠퍼스 방송국 KUBS",
    "embed": true,
-   "checked": "2026-12-29T03:54:00+09:00"
+   "checked": "2026-12-29T03:57:00+09:00"
   },
   {
    "name": "강원대",
@@ -67,17 +67,6 @@
    "channel": "국립목포대학교 학생총회",
    "embed": false,
    "checked": "2026-12-29T03:54:00+09:00"
-  },
-  {
-   "name": "국립부경대",
-   "campus": "대연",
-   "date": "2026-12-28 18:00",
-   "video": "03G4LcUWwDw",
-   "state": "replay",
-   "start": "2026-12-28T18:07:57+09:00",
-   "channel": "국립부경대학교 방송국 PBS",
-   "embed": false,
-   "checked": "2026-12-29T01:54:00+09:00"
   },
   {
    "name": "동명대",
