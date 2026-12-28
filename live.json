@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T23:27:01+09:00",
+ "updated": "2026-12-28T23:30:01+09:00",
  "items": [
   {
    "name": "KAIST",
@@ -25,17 +25,6 @@
    "checked": "2026-12-28T23:15:00+09:00"
   },
   {
-   "name": "강원대",
-   "campus": "춘천",
-   "date": "2026-12-28 18:00",
-   "video": "FMW_ZXsK5qY",
-   "state": "live",
-   "start": "2026-12-28T17:07:54+09:00",
-   "channel": "KUBS 강원대학교 방송국",
-   "embed": true,
-   "checked": "2026-12-28T23:18:00+09:00"
-  },
-  {
    "name": "건국대",
    "campus": "글로컬",
    "date": "2026-12-28 14:00",
@@ -45,28 +34,6 @@
    "channel": "건대방송국 ABS",
    "embed": true,
    "checked": "2026-12-28T23:21:00+09:00"
-  },
-  {
-   "name": "경북대",
-   "campus": "대구",
-   "date": "2026-12-28 18:30",
-   "video": "UpZAsIhmaPI",
-   "state": "live",
-   "start": "2026-12-28T17:30:54+09:00",
-   "channel": "경북대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-28T23:18:00+09:00"
-  },
-  {
-   "name": "경성대",
-   "campus": "",
-   "date": "2026-12-28 18:00",
-   "video": "Fq-tmb_EQl0",
-   "state": "live",
-   "start": "2026-12-28T17:00:15+09:00",
-   "channel": "경성대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-28T23:18:00+09:00"
   },
   {
    "name": "경희대",
@@ -91,28 +58,6 @@
    "checked": "2026-12-28T22:03:00+09:00"
   },
   {
-   "name": "국립목포대",
-   "campus": "무안",
-   "date": "2026-12-28 13:00",
-   "video": "RvbzURrB6zc",
-   "state": "live",
-   "start": "2026-12-28T12:30:31+09:00",
-   "channel": "국립목포대학교 학생총회",
-   "embed": false,
-   "checked": "2026-12-28T23:18:00+09:00"
-  },
-  {
-   "name": "국립부경대",
-   "campus": "대연",
-   "date": "2026-12-28 18:00",
-   "video": "03G4LcUWwDw",
-   "state": "live",
-   "start": "2026-12-28T18:07:57+09:00",
-   "channel": "국립부경대학교 방송국 PBS",
-   "embed": false,
-   "checked": "2026-12-28T23:18:00+09:00"
-  },
-  {
    "name": "대구대",
    "campus": "경산",
    "date": "2026-12-28 18:00",
@@ -133,17 +78,6 @@
    "channel": "동명대학교 제48대 FLARE 총학생회",
    "embed": false,
    "checked": "2026-12-28T23:21:00+09:00"
-  },
-  {
-   "name": "삼육대",
-   "campus": "",
-   "date": "2026-12-28 15:00",
-   "video": "Sulz2gunGNI",
-   "state": "live",
-   "start": "2026-12-28T14:49:25+09:00",
-   "channel": "삼육대학교 - 언론사",
-   "embed": false,
-   "checked": "2026-12-28T23:18:00+09:00"
   },
   {
    "name": "상명대",
@@ -234,17 +168,6 @@
    "checked": "2026-12-28T22:00:00+09:00"
   },
   {
-   "name": "조선대",
-   "campus": "광주",
-   "date": "2026-12-28 15:00",
-   "video": "_C0b2MuySZ4",
-   "state": "live",
-   "start": "2026-12-28T16:47:59+09:00",
-   "channel": "조선대학교 CUEB",
-   "embed": true,
-   "checked": "2026-12-28T23:18:00+09:00"
-  },
-  {
    "name": "총신대",
    "campus": "사당",
    "date": "2026-12-28 18:00",
@@ -252,17 +175,6 @@
    "state": "replay",
    "start": "2026-12-28T17:32:20+09:00",
    "channel": "총신대학교 교육방송국 C.S.B.S.",
-   "embed": true,
-   "checked": "2026-12-28T23:18:00+09:00"
-  },
-  {
-   "name": "한국교원대",
-   "campus": "청주",
-   "date": "2026-12-28 19:00",
-   "video": "9Jmd8F-dwNU",
-   "state": "live",
-   "start": "2026-12-28T18:44:47+09:00",
-   "channel": "한국교원대학교 교육방송국 KNUE TV",
    "embed": true,
    "checked": "2026-12-28T23:18:00+09:00"
   }
