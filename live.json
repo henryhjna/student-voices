@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T17:39:01+09:00",
+ "updated": "2026-12-28T17:42:01+09:00",
  "items": [
   {
    "name": "경희대",
@@ -12,28 +12,6 @@
    "channel": "VOU 경희대학교 대학의소리방송국 [국제]",
    "embed": true,
    "checked": "2026-12-28T17:27:00+09:00"
-  },
-  {
-   "name": "광주교대",
-   "campus": "",
-   "date": "2026-12-28 13:00",
-   "video": "K7_lRqD0ppw",
-   "state": "live",
-   "start": "2026-12-28T13:48:29+09:00",
-   "channel": "광주교육대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-28T17:30:00+09:00"
-  },
-  {
-   "name": "국립목포대",
-   "campus": "무안",
-   "date": "2026-12-28 13:00",
-   "video": "RvbzURrB6zc",
-   "state": "live",
-   "start": "2026-12-28T12:30:31+09:00",
-   "channel": "국립목포대학교 학생총회",
-   "embed": false,
-   "checked": "2026-12-28T17:30:00+09:00"
   },
   {
    "name": "상명대",
@@ -67,17 +45,6 @@
    "channel": "조선대학교 CUEB",
    "embed": true,
    "checked": "2026-12-28T17:06:00+09:00"
-  },
-  {
-   "name": "한국외대",
-   "campus": "글로벌",
-   "date": "2026-12-28 13:00",
-   "video": "Km-rzZzUi0o",
-   "state": "live",
-   "start": "2026-12-28T13:01:22+09:00",
-   "channel": "FBS 외대교육방송국 Global",
-   "embed": true,
-   "checked": "2026-12-28T17:30:00+09:00"
   }
  ]
 }
