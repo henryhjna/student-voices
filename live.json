@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-28T16:54:03+09:00",
+ "updated": "2026-12-28T16:57:01+09:00",
  "items": [
+  {
+   "name": "KAIST",
+   "campus": "대전",
+   "date": "2026-12-28 17:00",
+   "video": "BGdVX-lj2vg",
+   "state": "live",
+   "start": "2026-12-28T16:50:13+09:00",
+   "channel": "KAIST 방송국 VOK",
+   "embed": true,
+   "checked": "2026-12-28T16:57:00+09:00"
+  },
   {
    "name": "강원대",
    "campus": "강릉",
@@ -22,7 +33,7 @@
    "start": "2026-12-28T17:00:00+09:00",
    "channel": "KUBS 강원대학교 방송국",
    "embed": true,
-   "checked": "2026-12-28T16:54:00+09:00"
+   "checked": "2026-12-28T16:57:00+09:00"
   },
   {
    "name": "건국대",
@@ -34,6 +45,17 @@
    "channel": "건대방송국 ABS",
    "embed": true,
    "checked": "2026-12-28T16:54:00+09:00"
+  },
+  {
+   "name": "경성대",
+   "campus": "",
+   "date": "2026-12-28 18:00",
+   "video": "Fq-tmb_EQl0",
+   "state": "scheduled",
+   "start": "2026-12-28T17:00:00+09:00",
+   "channel": "경성대학교 총학생회",
+   "embed": true,
+   "checked": "2026-12-28T16:57:00+09:00"
   },
   {
    "name": "광운대",
@@ -78,6 +100,17 @@
    "channel": "명지대학교방송국",
    "embed": true,
    "checked": "2026-12-28T16:54:00+09:00"
+  },
+  {
+   "name": "삼육대",
+   "campus": "",
+   "date": "2026-12-28 15:00",
+   "video": "Sulz2gunGNI",
+   "state": "live",
+   "start": "2026-12-28T14:49:25+09:00",
+   "channel": "삼육대학교 - 언론사",
+   "embed": false,
+   "checked": "2026-12-28T16:57:00+09:00"
   },
   {
    "name": "세종대",
