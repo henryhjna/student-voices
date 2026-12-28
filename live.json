@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T22:27:01+09:00",
+ "updated": "2026-12-28T22:30:01+09:00",
  "items": [
   {
    "name": "KAIST",
@@ -12,17 +12,6 @@
    "channel": "KAIST 방송국 VOK",
    "embed": true,
    "checked": "2026-12-28T22:00:00+09:00"
-  },
-  {
-   "name": "강원대",
-   "campus": "강릉",
-   "date": "2026-12-28 13:00",
-   "video": "k4iiQQpgDHo",
-   "state": "live",
-   "start": "2026-12-28T13:00:25+09:00",
-   "channel": "강원대학교 강릉캠퍼스 총학생회 개화",
-   "embed": false,
-   "checked": "2026-12-28T22:18:00+09:00"
   },
   {
    "name": "강원대",
@@ -102,50 +91,6 @@
    "checked": "2026-12-28T22:21:00+09:00"
   },
   {
-   "name": "대구대",
-   "campus": "경산",
-   "date": "2026-12-28 18:00",
-   "video": "J9AVJeaHp58",
-   "state": "live",
-   "start": "2026-12-28T17:41:32+09:00",
-   "channel": "대구대학교 제42대 서담 총학생회",
-   "embed": false,
-   "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
-   "name": "동명대",
-   "campus": "",
-   "date": "2026-12-28 18:00",
-   "video": "Uc-n6IZUOY8",
-   "state": "live",
-   "start": "2026-12-28T17:55:33+09:00",
-   "channel": "동명대학교 제48대 FLARE 총학생회",
-   "embed": false,
-   "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
-   "name": "동의대",
-   "campus": "",
-   "date": "2026-12-28 17:00",
-   "video": "R3W-DVBbI6k",
-   "state": "live",
-   "start": "2026-12-28T19:06:58+09:00",
-   "channel": "동의대학교 방송국 DEBS",
-   "embed": true,
-   "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
-   "name": "명지대",
-   "campus": "자연",
-   "date": "2026-12-28 13:00",
-   "video": "wBNcPocw1yM",
-   "state": "live",
-   "start": "2026-12-28T12:54:59+09:00",
-   "channel": "명지대학교방송국",
-   "embed": true,
-   "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
    "name": "삼육대",
    "campus": "",
    "date": "2026-12-28 15:00",
@@ -166,28 +111,6 @@
    "channel": "서경대학교 서포터즈 SKU CAST",
    "embed": true,
    "checked": "2026-12-28T21:57:00+09:00"
-  },
-  {
-   "name": "인제대",
-   "campus": "김해",
-   "date": "2026-12-28 18:00",
-   "video": "mjV2_vu3r40",
-   "state": "live",
-   "start": "2026-12-28T15:47:07+09:00",
-   "channel": "IUM",
-   "embed": true,
-   "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
-   "name": "인천대",
-   "campus": "",
-   "date": "2026-12-28 18:30",
-   "video": "xCLYbpwMuIM",
-   "state": "live",
-   "start": "2026-12-28T17:30:17+09:00",
-   "channel": "인천대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-28T22:18:00+09:00"
   },
   {
    "name": "전북대",
@@ -232,28 +155,6 @@
    "channel": "한국교원대학교 교육방송국 KNUE TV",
    "embed": true,
    "checked": "2026-12-28T22:21:00+09:00"
-  },
-  {
-   "name": "한국기술교육대",
-   "campus": "",
-   "date": "2026-12-28 17:00",
-   "video": "2zrWW2GiKaE",
-   "state": "live",
-   "start": "2026-12-28T17:01:50+09:00",
-   "channel": "한국기술교육대학교 교양방송국 KCBS",
-   "embed": false,
-   "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
-   "name": "한성대",
-   "campus": "서울",
-   "date": "2026-12-28 17:00",
-   "video": "kVu5ZXXhVdM",
-   "state": "live",
-   "start": "2026-12-28T16:33:09+09:00",
-   "channel": "한성대학교 방송국 HBS",
-   "embed": true,
-   "checked": "2026-12-28T22:18:00+09:00"
   }
  ]
 }
