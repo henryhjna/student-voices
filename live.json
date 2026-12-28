@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T22:54:03+09:00",
+ "updated": "2026-12-28T22:57:01+09:00",
  "items": [
   {
    "name": "KAIST",
@@ -12,6 +12,17 @@
    "channel": "KAIST 방송국 VOK",
    "embed": true,
    "checked": "2026-12-28T22:00:00+09:00"
+  },
+  {
+   "name": "강원대",
+   "campus": "강릉",
+   "date": "2026-12-28 13:00",
+   "video": "k4iiQQpgDHo",
+   "state": "live",
+   "start": "2026-12-28T13:00:25+09:00",
+   "channel": "강원대학교 강릉캠퍼스 총학생회 개화",
+   "embed": false,
+   "checked": "2026-12-28T22:57:00+09:00"
   },
   {
    "name": "강원대",
@@ -39,12 +50,12 @@
    "name": "경희대",
    "campus": "국제",
    "date": "2026-12-28 18:00",
-   "video": "uFormtZKqE0",
-   "state": "replay",
-   "start": "2026-12-28T19:45:46+09:00",
+   "video": "KGTVLj-zJzc",
+   "state": "live",
+   "start": "2026-12-28T22:32:36+09:00",
    "channel": "VOU 경희대학교 대학의소리방송국 [국제]",
    "embed": true,
-   "checked": "2026-12-28T20:57:00+09:00"
+   "checked": "2026-12-28T22:57:00+09:00"
   },
   {
    "name": "광주교대",
@@ -78,6 +89,28 @@
    "channel": "동명대학교 제48대 FLARE 총학생회",
    "embed": false,
    "checked": "2026-12-28T22:54:00+09:00"
+  },
+  {
+   "name": "동의대",
+   "campus": "",
+   "date": "2026-12-28 17:00",
+   "video": "R3W-DVBbI6k",
+   "state": "live",
+   "start": "2026-12-28T19:06:58+09:00",
+   "channel": "동의대학교 방송국 DEBS",
+   "embed": true,
+   "checked": "2026-12-28T22:57:00+09:00"
+  },
+  {
+   "name": "명지대",
+   "campus": "자연",
+   "date": "2026-12-28 13:00",
+   "video": "wBNcPocw1yM",
+   "state": "live",
+   "start": "2026-12-28T12:54:59+09:00",
+   "channel": "명지대학교방송국",
+   "embed": true,
+   "checked": "2026-12-28T22:57:00+09:00"
   },
   {
    "name": "상명대",
@@ -166,6 +199,17 @@
    "channel": "UBS전북대학교 방송국",
    "embed": true,
    "checked": "2026-12-28T22:00:00+09:00"
+  },
+  {
+   "name": "한국기술교육대",
+   "campus": "",
+   "date": "2026-12-28 17:00",
+   "video": "2zrWW2GiKaE",
+   "state": "live",
+   "start": "2026-12-28T17:01:50+09:00",
+   "channel": "한국기술교육대학교 교양방송국 KCBS",
+   "embed": false,
+   "checked": "2026-12-28T22:57:00+09:00"
   }
  ]
 }
