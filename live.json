@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T04:24:01+09:00",
+ "updated": "2026-12-29T04:27:01+09:00",
  "items": [
   {
    "name": "강원대",
@@ -122,17 +122,6 @@
    "channel": "조선대학교 CUEB",
    "embed": true,
    "checked": "2026-12-29T03:00:00+09:00"
-  },
-  {
-   "name": "한림대",
-   "campus": "",
-   "date": "2026-12-28 14:00",
-   "video": "SqcpqRhjtzE",
-   "state": "replay",
-   "start": "2026-12-28T15:13:36+09:00",
-   "channel": "강원일보",
-   "embed": true,
-   "checked": "2026-12-29T04:24:00+09:00"
   }
  ]
 }
