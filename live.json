@@ -1,28 +1,5 @@
 {
  "version": 1,
- "updated": "2026-12-28T00:27:37+09:00",
- "items": [
-  {
-   "name": "강원대",
-   "campus": "춘천",
-   "date": "2026-12-28 18:00",
-   "video": "6jrReOA1B80",
-   "state": "scheduled",
-   "start": "2026-12-28T17:00:00+09:00",
-   "channel": "KUBS 강원대학교 방송국",
-   "embed": true,
-   "checked": "2026-12-28T00:24:00+09:00"
-  },
-  {
-   "name": "경성대",
-   "campus": "",
-   "date": "2026-12-28 18:00",
-   "video": "Fq-tmb_EQl0",
-   "state": "scheduled",
-   "start": "2026-12-28T17:00:00+09:00",
-   "channel": "경성대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-28T00:24:00+09:00"
-  }
- ]
+ "updated": "2026-12-28T11:30:00+09:00",
+ "items": []
 }
