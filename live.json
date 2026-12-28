@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-28T16:00:01+09:00",
+ "updated": "2026-12-28T16:03:01+09:00",
  "items": [
+  {
+   "name": "KAIST",
+   "campus": "대전",
+   "date": "2026-12-28 17:00",
+   "video": "BGdVX-lj2vg",
+   "state": "scheduled",
+   "start": "2026-12-28T17:00:00+09:00",
+   "channel": "KAIST 방송국 VOK",
+   "embed": true,
+   "checked": "2026-12-28T16:03:00+09:00"
+  },
   {
    "name": "강원대",
    "campus": "강릉",
@@ -66,7 +77,7 @@
    "start": "2026-12-28T14:49:25+09:00",
    "channel": "삼육대학교 - 언론사",
    "embed": false,
-   "checked": "2026-12-28T15:57:00+09:00"
+   "checked": "2026-12-28T16:03:00+09:00"
   },
   {
    "name": "세종대",
