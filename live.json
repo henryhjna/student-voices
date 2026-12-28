@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T22:21:01+09:00",
+ "updated": "2026-12-28T22:24:01+09:00",
  "items": [
   {
    "name": "KAIST",
@@ -180,17 +180,6 @@
   },
   {
    "name": "상명대",
-   "campus": "서울",
-   "date": "2026-12-28 18:30",
-   "video": "hxRsh1a6MRM",
-   "state": "live",
-   "start": "2026-12-28T17:48:49+09:00",
-   "channel": "상명대학교 서울캠퍼스 교육방송국 SMBS",
-   "embed": true,
-   "checked": "2026-12-28T22:12:00+09:00"
-  },
-  {
-   "name": "상명대",
    "campus": "천안",
    "date": "2026-12-28 18:30",
    "video": "frpaKz12FYE",
@@ -309,17 +298,6 @@
    "channel": "한국기술교육대학교 교양방송국 KCBS",
    "embed": false,
    "checked": "2026-12-28T22:18:00+09:00"
-  },
-  {
-   "name": "한국외대",
-   "campus": "글로벌",
-   "date": "2026-12-28 13:00",
-   "video": "Km-rzZzUi0o",
-   "state": "replay",
-   "start": "2026-12-28T13:01:22+09:00",
-   "channel": "FBS 외대교육방송국 Global",
-   "embed": true,
-   "checked": "2026-12-28T20:21:00+09:00"
   },
   {
    "name": "한성대",
