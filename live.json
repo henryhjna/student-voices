@@ -1,7 +1,18 @@
 {
  "version": 1,
- "updated": "2026-12-28T13:00:00+09:00",
+ "updated": "2026-12-28T13:03:00+09:00",
  "items": [
+  {
+   "name": "강원대",
+   "campus": "강릉",
+   "date": "2026-12-28 13:00",
+   "video": "k4iiQQpgDHo",
+   "state": "live",
+   "start": "2026-12-28T13:00:25+09:00",
+   "channel": "강원대학교 강릉캠퍼스 총학생회 개화",
+   "embed": false,
+   "checked": "2026-12-28T13:03:00+09:00"
+  },
   {
    "name": "명지대",
    "campus": "자연",
@@ -11,18 +22,40 @@
    "start": "2026-12-28T12:54:59+09:00",
    "channel": "명지대학교방송국",
    "embed": true,
-   "checked": "2026-12-28T13:00:00+09:00"
+   "checked": "2026-12-28T13:03:00+09:00"
+  },
+  {
+   "name": "영남대",
+   "campus": "경산",
+   "date": "2026-12-28 13:00",
+   "video": "SLdkQxU7P38",
+   "state": "live",
+   "start": "2026-12-28T13:00:47+09:00",
+   "channel": "영남대학교 교육방송 UBS",
+   "embed": true,
+   "checked": "2026-12-28T13:03:00+09:00"
+  },
+  {
+   "name": "용인대",
+   "campus": "",
+   "date": "2026-12-28 13:00",
+   "video": "gF-E9CHY7gs",
+   "state": "live",
+   "start": "2026-12-28T13:00:22+09:00",
+   "channel": "용인대학교 교육방송국 YBS",
+   "embed": true,
+   "checked": "2026-12-28T13:03:00+09:00"
   },
   {
    "name": "한국외대",
    "campus": "글로벌",
    "date": "2026-12-28 13:00",
    "video": "Km-rzZzUi0o",
-   "state": "scheduled",
-   "start": "2026-12-28T14:00:00+09:00",
+   "state": "live",
+   "start": "2026-12-28T13:01:22+09:00",
    "channel": "FBS 외대교육방송국 Global",
    "embed": true,
-   "checked": "2026-12-28T13:00:00+09:00"
+   "checked": "2026-12-28T13:03:00+09:00"
   }
  ]
 }
