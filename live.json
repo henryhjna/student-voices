@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T22:24:01+09:00",
+ "updated": "2026-12-28T22:27:01+09:00",
  "items": [
   {
    "name": "KAIST",
@@ -26,17 +26,6 @@
   },
   {
    "name": "강원대",
-   "campus": "삼척·도계",
-   "date": "2026-12-28 18:00",
-   "video": "XpDN1p7Xbg4",
-   "state": "live",
-   "start": "2026-12-28T19:44:14+09:00",
-   "channel": "강원대학교 삼척ㆍ도계캠퍼스 방송국 KUBS",
-   "embed": true,
-   "checked": "2026-12-28T22:15:00+09:00"
-  },
-  {
-   "name": "강원대",
    "campus": "춘천",
    "date": "2026-12-28 18:00",
    "video": "FMW_ZXsK5qY",
@@ -45,17 +34,6 @@
    "channel": "KUBS 강원대학교 방송국",
    "embed": true,
    "checked": "2026-12-28T22:21:00+09:00"
-  },
-  {
-   "name": "건국대",
-   "campus": "글로컬",
-   "date": "2026-12-28 14:00",
-   "video": "NAmRWXGkZFo",
-   "state": "live",
-   "start": "2026-12-28T13:55:08+09:00",
-   "channel": "건대방송국 ABS",
-   "embed": true,
-   "checked": "2026-12-28T22:15:00+09:00"
   },
   {
    "name": "경북대",
@@ -179,17 +157,6 @@
    "checked": "2026-12-28T22:21:00+09:00"
   },
   {
-   "name": "상명대",
-   "campus": "천안",
-   "date": "2026-12-28 18:30",
-   "video": "frpaKz12FYE",
-   "state": "live",
-   "start": "2026-12-28T17:54:26+09:00",
-   "channel": "상명대학교 교육방송국SMBS",
-   "embed": true,
-   "checked": "2026-12-28T22:15:00+09:00"
-  },
-  {
    "name": "서경대",
    "campus": "",
    "date": "2026-12-28 18:00",
@@ -199,28 +166,6 @@
    "channel": "서경대학교 서포터즈 SKU CAST",
    "embed": true,
    "checked": "2026-12-28T21:57:00+09:00"
-  },
-  {
-   "name": "연세대",
-   "campus": "미래",
-   "date": "2026-12-28 16:00",
-   "video": "Cwr4FBThDHQ",
-   "state": "live",
-   "start": "2026-12-28T17:28:13+09:00",
-   "channel": "연세미래방송국 YMBS",
-   "embed": true,
-   "checked": "2026-12-28T22:15:00+09:00"
-  },
-  {
-   "name": "용인대",
-   "campus": "",
-   "date": "2026-12-28 13:00",
-   "video": "gF-E9CHY7gs",
-   "state": "live",
-   "start": "2026-12-28T13:00:22+09:00",
-   "channel": "용인대학교 교육방송국 YBS",
-   "embed": true,
-   "checked": "2026-12-28T22:15:00+09:00"
   },
   {
    "name": "인제대",
