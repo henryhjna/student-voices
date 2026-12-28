@@ -1,14 +1,14 @@
 {
  "version": 1,
- "updated": "2026-12-29T04:18:01+09:00",
+ "updated": "2026-12-29T04:21:01+09:00",
  "items": [
   {
    "name": "강원대",
    "campus": "삼척·도계",
    "date": "2026-12-28 18:00",
-   "video": "EH-1wWODTZg",
-   "state": "live",
-   "start": "2026-12-29T03:49:35+09:00",
+   "video": "lY34mG4oKOs",
+   "state": "replay",
+   "start": "2026-12-28T23:19:09+09:00",
    "channel": "강원대학교 삼척ㆍ도계캠퍼스 방송국 KUBS",
    "embed": true,
    "checked": "2026-12-29T04:15:00+09:00"
@@ -23,17 +23,6 @@
    "channel": "강원대학교 원주캠퍼스 총학생회",
    "embed": false,
    "checked": "2026-12-29T04:18:00+09:00"
-  },
-  {
-   "name": "경북대",
-   "campus": "대구",
-   "date": "2026-12-28 18:30",
-   "video": "UpZAsIhmaPI",
-   "state": "replay",
-   "start": "2026-12-28T17:30:54+09:00",
-   "channel": "경북대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-29T02:18:00+09:00"
   },
   {
    "name": "경성대",
