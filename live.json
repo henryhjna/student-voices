@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T02:21:00+09:00",
+ "updated": "2026-12-29T02:24:00+09:00",
  "items": [
   {
    "name": "강원대",
@@ -210,17 +210,6 @@
    "channel": "조선대학교 CUEB",
    "embed": true,
    "checked": "2026-12-29T02:18:00+09:00"
-  },
-  {
-   "name": "한국교원대",
-   "campus": "청주",
-   "date": "2026-12-28 19:00",
-   "video": "9Jmd8F-dwNU",
-   "state": "replay",
-   "start": "2026-12-28T18:44:47+09:00",
-   "channel": "한국교원대학교 교육방송국 KNUE TV",
-   "embed": true,
-   "checked": "2026-12-29T00:21:00+09:00"
   }
  ]
 }
