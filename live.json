@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T21:54:03+09:00",
+ "updated": "2026-12-28T21:57:01+09:00",
  "items": [
   {
    "name": "강원대",
@@ -69,6 +69,28 @@
    "checked": "2026-12-28T21:54:00+09:00"
   },
   {
+   "name": "대구대",
+   "campus": "경산",
+   "date": "2026-12-28 18:00",
+   "video": "J9AVJeaHp58",
+   "state": "live",
+   "start": "2026-12-28T17:41:32+09:00",
+   "channel": "대구대학교 제42대 서담 총학생회",
+   "embed": false,
+   "checked": "2026-12-28T21:57:00+09:00"
+  },
+  {
+   "name": "동명대",
+   "campus": "",
+   "date": "2026-12-28 18:00",
+   "video": "Uc-n6IZUOY8",
+   "state": "live",
+   "start": "2026-12-28T17:55:33+09:00",
+   "channel": "동명대학교 제48대 FLARE 총학생회",
+   "embed": false,
+   "checked": "2026-12-28T21:57:00+09:00"
+  },
+  {
    "name": "상명대",
    "campus": "서울",
    "date": "2026-12-28 18:30",
@@ -89,6 +111,17 @@
    "channel": "상명대학교 교육방송국SMBS",
    "embed": true,
    "checked": "2026-12-28T21:54:00+09:00"
+  },
+  {
+   "name": "서경대",
+   "campus": "",
+   "date": "2026-12-28 18:00",
+   "video": "EzabadQCm7U",
+   "state": "replay",
+   "start": "2026-12-28T17:40:09+09:00",
+   "channel": "서경대학교 서포터즈 SKU CAST",
+   "embed": true,
+   "checked": "2026-12-28T21:57:00+09:00"
   },
   {
    "name": "연세대",
@@ -133,6 +166,17 @@
    "channel": "IUM",
    "embed": true,
    "checked": "2026-12-28T21:54:00+09:00"
+  },
+  {
+   "name": "인천대",
+   "campus": "",
+   "date": "2026-12-28 18:30",
+   "video": "xCLYbpwMuIM",
+   "state": "live",
+   "start": "2026-12-28T17:30:17+09:00",
+   "channel": "인천대학교 총학생회",
+   "embed": true,
+   "checked": "2026-12-28T21:57:00+09:00"
   },
   {
    "name": "한국교원대",
