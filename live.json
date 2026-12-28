@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T19:21:00+09:00",
+ "updated": "2026-12-28T19:24:00+09:00",
  "items": [
   {
    "name": "KAIST",
@@ -12,17 +12,6 @@
    "channel": "KAIST 방송국 VOK",
    "embed": true,
    "checked": "2026-12-28T19:15:00+09:00"
-  },
-  {
-   "name": "강원대",
-   "campus": "강릉",
-   "date": "2026-12-28 13:00",
-   "video": "k4iiQQpgDHo",
-   "state": "live",
-   "start": "2026-12-28T13:00:25+09:00",
-   "channel": "강원대학교 강릉캠퍼스 총학생회 개화",
-   "embed": false,
-   "checked": "2026-12-28T19:12:00+09:00"
   },
   {
    "name": "강원대",
@@ -142,17 +131,6 @@
    "state": "replay",
    "start": "2026-12-28T17:51:06+09:00",
    "channel": "동의대학교 방송국 DEBS",
-   "embed": true,
-   "checked": "2026-12-28T19:12:00+09:00"
-  },
-  {
-   "name": "명지대",
-   "campus": "자연",
-   "date": "2026-12-28 13:00",
-   "video": "wBNcPocw1yM",
-   "state": "live",
-   "start": "2026-12-28T12:54:59+09:00",
-   "channel": "명지대학교방송국",
    "embed": true,
    "checked": "2026-12-28T19:12:00+09:00"
   },
