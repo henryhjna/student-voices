@@ -1,18 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-29T03:21:01+09:00",
+ "updated": "2026-12-29T03:30:01+09:00",
  "items": [
-  {
-   "name": "강원대",
-   "campus": "삼척·도계",
-   "date": "2026-12-28 18:00",
-   "video": "lY34mG4oKOs",
-   "state": "live",
-   "start": "2026-12-28T23:19:09+09:00",
-   "channel": "강원대학교 삼척ㆍ도계캠퍼스 방송국 KUBS",
-   "embed": true,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
   {
    "name": "강원대",
    "campus": "원주",
@@ -58,17 +47,6 @@
    "checked": "2026-12-29T02:54:00+09:00"
   },
   {
-   "name": "국립목포대",
-   "campus": "무안",
-   "date": "2026-12-28 13:00",
-   "video": "RvbzURrB6zc",
-   "state": "live",
-   "start": "2026-12-28T12:30:31+09:00",
-   "channel": "국립목포대학교 학생총회",
-   "embed": false,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
-  {
    "name": "국립부경대",
    "campus": "대연",
    "date": "2026-12-28 18:00",
@@ -80,17 +58,6 @@
    "checked": "2026-12-29T01:54:00+09:00"
   },
   {
-   "name": "동명대",
-   "campus": "",
-   "date": "2026-12-28 18:00",
-   "video": "Uc-n6IZUOY8",
-   "state": "live",
-   "start": "2026-12-28T17:55:33+09:00",
-   "channel": "동명대학교 제48대 FLARE 총학생회",
-   "embed": false,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
-  {
    "name": "동의대",
    "campus": "",
    "date": "2026-12-28 17:00",
@@ -100,61 +67,6 @@
    "channel": "동의대학교 방송국 DEBS",
    "embed": true,
    "checked": "2026-12-29T03:21:00+09:00"
-  },
-  {
-   "name": "삼육대",
-   "campus": "",
-   "date": "2026-12-28 15:00",
-   "video": "Sulz2gunGNI",
-   "state": "live",
-   "start": "2026-12-28T14:49:25+09:00",
-   "channel": "삼육대학교 - 언론사",
-   "embed": false,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
-  {
-   "name": "상명대",
-   "campus": "서울",
-   "date": "2026-12-28 18:30",
-   "video": "hxRsh1a6MRM",
-   "state": "live",
-   "start": "2026-12-28T17:48:49+09:00",
-   "channel": "상명대학교 서울캠퍼스 교육방송국 SMBS",
-   "embed": true,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
-  {
-   "name": "상명대",
-   "campus": "천안",
-   "date": "2026-12-28 18:30",
-   "video": "frpaKz12FYE",
-   "state": "live",
-   "start": "2026-12-28T17:54:26+09:00",
-   "channel": "상명대학교 교육방송국SMBS",
-   "embed": true,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
-  {
-   "name": "연세대",
-   "campus": "미래",
-   "date": "2026-12-28 16:00",
-   "video": "Cwr4FBThDHQ",
-   "state": "live",
-   "start": "2026-12-28T17:28:13+09:00",
-   "channel": "연세미래방송국 YMBS",
-   "embed": true,
-   "checked": "2026-12-29T03:18:00+09:00"
-  },
-  {
-   "name": "인제대",
-   "campus": "김해",
-   "date": "2026-12-28 18:00",
-   "video": "mjV2_vu3r40",
-   "state": "live",
-   "start": "2026-12-28T15:47:07+09:00",
-   "channel": "IUM",
-   "embed": true,
-   "checked": "2026-12-29T03:18:00+09:00"
   },
   {
    "name": "조선대",
