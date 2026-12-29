@@ -1,29 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-30T02:27:00+09:00",
+ "updated": "2026-12-30T02:30:00+09:00",
  "items": [
-  {
-   "name": "가천대",
-   "campus": "글로벌·메디컬",
-   "date": "2026-12-29 17:00",
-   "video": "ThURmzsAVIw",
-   "state": "live",
-   "start": "2026-12-29T15:46:49+09:00",
-   "channel": "가천대학교 가천방송국 GBS",
-   "embed": true,
-   "checked": "2026-12-30T02:18:00+09:00"
-  },
-  {
-   "name": "부산외대",
-   "campus": "부산",
-   "date": "2026-12-29 17:00",
-   "video": "HQh1Bs1NNOc",
-   "state": "live",
-   "start": "2026-12-29T17:19:21+09:00",
-   "channel": "부산외국어대학교 방송국 BFBS",
-   "embed": true,
-   "checked": "2026-12-30T02:18:00+09:00"
-  },
   {
    "name": "서울교대",
    "campus": "",
@@ -34,17 +12,6 @@
    "channel": "서울교육대학교 교육방송국 SEBS",
    "embed": true,
    "checked": "2026-12-30T01:15:00+09:00"
-  },
-  {
-   "name": "인하대",
-   "campus": "인천",
-   "date": "2026-12-29 18:00",
-   "video": "QhDMgMX8xLc",
-   "state": "live",
-   "start": "2026-12-29T18:31:36+09:00",
-   "channel": "인하대학교방송국 IBS",
-   "embed": true,
-   "checked": "2026-12-30T02:18:00+09:00"
   },
   {
    "name": "제주대",
@@ -67,17 +34,6 @@
    "channel": "진주교대 교육방송국 JBS",
    "embed": true,
    "checked": "2026-12-30T00:51:00+09:00"
-  },
-  {
-   "name": "충북대",
-   "campus": "",
-   "date": "2026-12-29 16:00",
-   "video": "IMrauc_IAk4",
-   "state": "live",
-   "start": "2026-12-29T15:22:58+09:00",
-   "channel": "충북대학교 교육방송국 CUBS",
-   "embed": true,
-   "checked": "2026-12-30T02:18:00+09:00"
   },
   {
    "name": "한양대",
