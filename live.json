@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T01:24:00+09:00",
+ "updated": "2026-12-30T01:27:00+09:00",
  "items": [
   {
    "name": "가천대",
@@ -36,17 +36,6 @@
    "checked": "2026-12-30T01:18:00+09:00"
   },
   {
-   "name": "국립한밭대",
-   "campus": "대전",
-   "date": "2026-12-29 18:00",
-   "video": "_RLl8Keb0Bg",
-   "state": "live",
-   "start": "2026-12-29T18:06:17+09:00",
-   "channel": "TJB NEWS",
-   "embed": true,
-   "checked": "2026-12-30T01:15:00+09:00"
-  },
-  {
    "name": "국민대",
    "campus": "서울",
    "date": "2026-12-29 18:00",
@@ -56,17 +45,6 @@
    "channel": "국민대학교 북악방송국 BBS",
    "embed": false,
    "checked": "2026-12-30T01:18:00+09:00"
-  },
-  {
-   "name": "부산외대",
-   "campus": "부산",
-   "date": "2026-12-29 17:00",
-   "video": "HQh1Bs1NNOc",
-   "state": "live",
-   "start": "2026-12-29T17:19:21+09:00",
-   "channel": "부산외국어대학교 방송국 BFBS",
-   "embed": true,
-   "checked": "2026-12-30T01:15:00+09:00"
   },
   {
    "name": "서울교대",
@@ -80,17 +58,6 @@
    "checked": "2026-12-30T01:15:00+09:00"
   },
   {
-   "name": "신한대",
-   "campus": "의정부",
-   "date": "2026-12-29 17:00",
-   "video": "un7z65Rerx4",
-   "state": "live",
-   "start": "2026-12-29T17:07:09+09:00",
-   "channel": "신한대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-30T01:15:00+09:00"
-  },
-  {
    "name": "울산대",
    "campus": "울산",
    "date": "2026-12-29 15:00",
@@ -100,17 +67,6 @@
    "channel": "경상일보TV",
    "embed": true,
    "checked": "2026-12-29T23:45:00+09:00"
-  },
-  {
-   "name": "제주대",
-   "campus": "아라 · 3차",
-   "date": "2026-12-29 18:00",
-   "video": "ACAKfGDLCQg",
-   "state": "live",
-   "start": "2026-12-29T18:29:46+09:00",
-   "channel": "제주대학교 교육방송 JEBS",
-   "embed": true,
-   "checked": "2026-12-30T01:15:00+09:00"
   },
   {
    "name": "진주교대",
@@ -135,17 +91,6 @@
    "checked": "2026-12-29T23:45:00+09:00"
   },
   {
-   "name": "충북대",
-   "campus": "",
-   "date": "2026-12-29 16:00",
-   "video": "IMrauc_IAk4",
-   "state": "live",
-   "start": "2026-12-29T15:22:58+09:00",
-   "channel": "충북대학교 교육방송국 CUBS",
-   "embed": true,
-   "checked": "2026-12-30T01:15:00+09:00"
-  },
-  {
    "name": "한남대",
    "campus": "",
    "date": "2026-12-29 18:00",
@@ -155,17 +100,6 @@
    "channel": "한남대학교 한남대학언론사",
    "embed": true,
    "checked": "2026-12-30T01:18:00+09:00"
-  },
-  {
-   "name": "한세대",
-   "campus": "군포",
-   "date": "2026-12-29 18:00",
-   "video": "NZcZcd2wHQ4",
-   "state": "live",
-   "start": "2026-12-29T17:58:16+09:00",
-   "channel": "한세대학교 대학언론 HNBC",
-   "embed": false,
-   "checked": "2026-12-30T01:15:00+09:00"
   },
   {
    "name": "한양대",
@@ -188,17 +122,6 @@
    "channel": "HIBS 홍대방송국",
    "embed": true,
    "checked": "2026-12-30T00:09:00+09:00"
-  },
-  {
-   "name": "홍익대",
-   "campus": "세종",
-   "date": "2026-12-29 16:00",
-   "video": "1n-hYqLfFmQ",
-   "state": "live",
-   "start": "2026-12-29T16:01:54+09:00",
-   "channel": "HBN 홍익대학교 교육방송국",
-   "embed": true,
-   "checked": "2026-12-30T01:15:00+09:00"
   }
  ]
 }
