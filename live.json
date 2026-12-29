@@ -1,28 +1,5 @@
 {
  "version": 1,
- "updated": "2026-12-29T16:15:01+09:00",
- "items": [
-  {
-   "name": "연세대",
-   "campus": "미래",
-   "date": "2026-12-28 16:00",
-   "video": "Cwr4FBThDHQ",
-   "state": "live",
-   "start": "2026-12-28T17:28:13+09:00",
-   "channel": "연세미래방송국 YMBS",
-   "embed": true,
-   "checked": "2026-12-29T16:06:00+09:00"
-  },
-  {
-   "name": "울산대",
-   "campus": "울산",
-   "date": "2026-12-29 15:00",
-   "video": "TkgvLZMwhlI",
-   "state": "live",
-   "start": "2026-12-29T14:30:32+09:00",
-   "channel": "UBC 뉴스",
-   "embed": true,
-   "checked": "2026-12-29T16:06:00+09:00"
-  }
- ]
+ "updated": "2026-12-29T16:18:01+09:00",
+ "items": []
 }
