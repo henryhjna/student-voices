@@ -1,51 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-30T01:27:00+09:00",
+ "updated": "2026-12-30T01:30:00+09:00",
  "items": [
-  {
-   "name": "가천대",
-   "campus": "글로벌·메디컬",
-   "date": "2026-12-29 17:00",
-   "video": "ThURmzsAVIw",
-   "state": "live",
-   "start": "2026-12-29T15:46:49+09:00",
-   "channel": "가천대학교 가천방송국 GBS",
-   "embed": true,
-   "checked": "2026-12-30T01:18:00+09:00"
-  },
-  {
-   "name": "가톨릭대",
-   "campus": "",
-   "date": "2026-12-29 19:00",
-   "video": "fZGE6sxoUAY",
-   "state": "live",
-   "start": "2026-12-29T18:53:47+09:00",
-   "channel": "가톨릭대학교총학생회",
-   "embed": true,
-   "checked": "2026-12-30T01:18:00+09:00"
-  },
-  {
-   "name": "국립경국대",
-   "campus": "",
-   "date": "2026-12-29 18:30",
-   "video": "H52u15fKYuY",
-   "state": "live",
-   "start": "2026-12-29T16:46:59+09:00",
-   "channel": "국립경국대신문",
-   "embed": false,
-   "checked": "2026-12-30T01:18:00+09:00"
-  },
-  {
-   "name": "국민대",
-   "campus": "서울",
-   "date": "2026-12-29 18:00",
-   "video": "_-JZ9LiMhSo",
-   "state": "live",
-   "start": "2026-12-29T21:00:30+09:00",
-   "channel": "국민대학교 북악방송국 BBS",
-   "embed": false,
-   "checked": "2026-12-30T01:18:00+09:00"
-  },
   {
    "name": "서울교대",
    "campus": "",
@@ -89,17 +45,6 @@
    "channel": "TJB NEWS",
    "embed": true,
    "checked": "2026-12-29T23:45:00+09:00"
-  },
-  {
-   "name": "한남대",
-   "campus": "",
-   "date": "2026-12-29 18:00",
-   "video": "dukDBpBw1N0",
-   "state": "live",
-   "start": "2026-12-29T17:57:48+09:00",
-   "channel": "한남대학교 한남대학언론사",
-   "embed": true,
-   "checked": "2026-12-30T01:18:00+09:00"
   },
   {
    "name": "한양대",
