@@ -1,5 +1,17 @@
 {
  "version": 1,
- "updated": "2026-12-29T16:18:01+09:00",
- "items": []
+ "updated": "2026-12-29T16:54:01+09:00",
+ "items": [
+  {
+   "name": "인하대",
+   "campus": "인천",
+   "date": "2026-12-29 18:00",
+   "video": "QhDMgMX8xLc",
+   "state": "scheduled",
+   "start": "2026-12-29T18:30:00+09:00",
+   "channel": "인하대학교방송국 IBS",
+   "embed": true,
+   "checked": "2026-12-29T16:54:00+09:00"
+  }
+ ]
 }
