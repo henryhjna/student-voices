@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T01:18:00+09:00",
+ "updated": "2026-12-30T01:24:00+09:00",
  "items": [
   {
    "name": "가천대",
@@ -100,17 +100,6 @@
    "channel": "경상일보TV",
    "embed": true,
    "checked": "2026-12-29T23:45:00+09:00"
-  },
-  {
-   "name": "인하대",
-   "campus": "인천",
-   "date": "2026-12-29 18:00",
-   "video": "QhDMgMX8xLc",
-   "state": "live",
-   "start": "2026-12-29T18:31:36+09:00",
-   "channel": "인하대학교방송국 IBS",
-   "embed": true,
-   "checked": "2026-12-30T01:12:00+09:00"
   },
   {
    "name": "제주대",
