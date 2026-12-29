@@ -1,17 +1,39 @@
 {
  "version": 1,
- "updated": "2026-12-30T00:51:00+09:00",
+ "updated": "2026-12-30T00:54:00+09:00",
  "items": [
+  {
+   "name": "가톨릭대",
+   "campus": "",
+   "date": "2026-12-29 19:00",
+   "video": "fZGE6sxoUAY",
+   "state": "live",
+   "start": "2026-12-29T18:53:47+09:00",
+   "channel": "가톨릭대학교총학생회",
+   "embed": true,
+   "checked": "2026-12-30T00:54:00+09:00"
+  },
+  {
+   "name": "국립경국대",
+   "campus": "",
+   "date": "2026-12-29 18:30",
+   "video": "H52u15fKYuY",
+   "state": "live",
+   "start": "2026-12-29T16:46:59+09:00",
+   "channel": "국립경국대신문",
+   "embed": false,
+   "checked": "2026-12-30T00:54:00+09:00"
+  },
   {
    "name": "국립한밭대",
    "campus": "대전",
    "date": "2026-12-29 18:00",
-   "video": "tbZKWPGGNbY",
+   "video": "_RLl8Keb0Bg",
    "state": "live",
-   "start": "2026-12-29T17:38:14+09:00",
-   "channel": "HNUBS-한밭대학교 방송국",
+   "start": "2026-12-29T18:06:17+09:00",
+   "channel": "TJB NEWS",
    "embed": true,
-   "checked": "2026-12-30T00:51:00+09:00"
+   "checked": "2026-12-30T00:54:00+09:00"
   },
   {
    "name": "국민대",
@@ -111,6 +133,28 @@
    "channel": "충북대학교 교육방송국 CUBS",
    "embed": true,
    "checked": "2026-12-30T00:51:00+09:00"
+  },
+  {
+   "name": "한세대",
+   "campus": "군포",
+   "date": "2026-12-29 18:00",
+   "video": "NZcZcd2wHQ4",
+   "state": "live",
+   "start": "2026-12-29T17:58:16+09:00",
+   "channel": "한세대학교 대학언론 HNBC",
+   "embed": false,
+   "checked": "2026-12-30T00:54:00+09:00"
+  },
+  {
+   "name": "한양대",
+   "campus": "ERICA",
+   "date": "2026-12-29 18:00",
+   "video": "qsWzCA__DJ4",
+   "state": "replay",
+   "start": "2026-12-29T17:52:55+09:00",
+   "channel": "ERICA 한대방송국 VOH",
+   "embed": true,
+   "checked": "2026-12-30T00:54:00+09:00"
   },
   {
    "name": "홍익대",
