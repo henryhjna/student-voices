@@ -1,7 +1,51 @@
 {
  "version": 1,
- "updated": "2026-12-30T01:48:00+09:00",
+ "updated": "2026-12-30T01:51:00+09:00",
  "items": [
+  {
+   "name": "가천대",
+   "campus": "글로벌·메디컬",
+   "date": "2026-12-29 17:00",
+   "video": "ThURmzsAVIw",
+   "state": "live",
+   "start": "2026-12-29T15:46:49+09:00",
+   "channel": "가천대학교 가천방송국 GBS",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
+  },
+  {
+   "name": "가톨릭대",
+   "campus": "",
+   "date": "2026-12-29 19:00",
+   "video": "fZGE6sxoUAY",
+   "state": "live",
+   "start": "2026-12-29T18:53:47+09:00",
+   "channel": "가톨릭대학교총학생회",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
+  },
+  {
+   "name": "국립한밭대",
+   "campus": "대전",
+   "date": "2026-12-29 18:00",
+   "video": "_RLl8Keb0Bg",
+   "state": "live",
+   "start": "2026-12-29T18:06:17+09:00",
+   "channel": "TJB NEWS",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
+  },
+  {
+   "name": "부산외대",
+   "campus": "부산",
+   "date": "2026-12-29 17:00",
+   "video": "HQh1Bs1NNOc",
+   "state": "live",
+   "start": "2026-12-29T17:19:21+09:00",
+   "channel": "부산외국어대학교 방송국 BFBS",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
+  },
   {
    "name": "서울교대",
    "campus": "",
@@ -12,6 +56,28 @@
    "channel": "서울교육대학교 교육방송국 SEBS",
    "embed": true,
    "checked": "2026-12-30T01:15:00+09:00"
+  },
+  {
+   "name": "인하대",
+   "campus": "인천",
+   "date": "2026-12-29 18:00",
+   "video": "QhDMgMX8xLc",
+   "state": "live",
+   "start": "2026-12-29T18:31:36+09:00",
+   "channel": "인하대학교방송국 IBS",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
+  },
+  {
+   "name": "제주대",
+   "campus": "아라 · 3차",
+   "date": "2026-12-29 18:00",
+   "video": "ACAKfGDLCQg",
+   "state": "replay",
+   "start": "2026-12-29T18:29:46+09:00",
+   "channel": "제주대학교 교육방송 JEBS",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
   },
   {
    "name": "진주교대",
@@ -36,6 +102,17 @@
    "checked": "2026-12-29T23:51:00+09:00"
   },
   {
+   "name": "충북대",
+   "campus": "",
+   "date": "2026-12-29 16:00",
+   "video": "IMrauc_IAk4",
+   "state": "live",
+   "start": "2026-12-29T15:22:58+09:00",
+   "channel": "충북대학교 교육방송국 CUBS",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
+  },
+  {
    "name": "한양대",
    "campus": "ERICA",
    "date": "2026-12-29 18:00",
@@ -56,6 +133,17 @@
    "channel": "HIBS 홍대방송국",
    "embed": true,
    "checked": "2026-12-30T00:09:00+09:00"
+  },
+  {
+   "name": "홍익대",
+   "campus": "세종",
+   "date": "2026-12-29 16:00",
+   "video": "1n-hYqLfFmQ",
+   "state": "live",
+   "start": "2026-12-29T16:01:54+09:00",
+   "channel": "HBN 홍익대학교 교육방송국",
+   "embed": true,
+   "checked": "2026-12-30T01:51:00+09:00"
   }
  ]
 }
