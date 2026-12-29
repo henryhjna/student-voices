@@ -1,5 +1,50 @@
 {
  "version": 1,
- "updated": "2026-12-29T17:36:01+09:00",
- "items": []
+ "updated": "2026-12-29T17:51:01+09:00",
+ "items": [
+  {
+   "name": "연세대",
+   "campus": "미래",
+   "date": "2026-12-28 16:00",
+   "video": "Cwr4FBThDHQ",
+   "state": "live",
+   "start": "2026-12-28T17:28:13+09:00",
+   "channel": "연세미래방송국 YMBS",
+   "embed": true,
+   "checked": "2026-12-29T17:51:00+09:00"
+  },
+  {
+   "name": "울산대",
+   "campus": "울산",
+   "date": "2026-12-29 15:00",
+   "video": "1y-jTtVB98c",
+   "state": "live",
+   "start": "2026-12-29T14:58:15+09:00",
+   "channel": "경상일보TV",
+   "embed": true,
+   "checked": "2026-12-29T17:51:00+09:00"
+  },
+  {
+   "name": "진주교대",
+   "campus": "",
+   "date": "2026-12-29 18:00",
+   "video": "pFuh8QU4hq4",
+   "state": "live",
+   "start": "2026-12-29T17:05:16+09:00",
+   "channel": "진주교대 교육방송국 JBS",
+   "embed": true,
+   "checked": "2026-12-29T17:51:00+09:00"
+  },
+  {
+   "name": "충북대",
+   "campus": "",
+   "date": "2026-12-29 16:00",
+   "video": "IMrauc_IAk4",
+   "state": "live",
+   "start": "2026-12-29T15:22:58+09:00",
+   "channel": "충북대학교 교육방송국 CUBS",
+   "embed": true,
+   "checked": "2026-12-29T17:51:00+09:00"
+  }
+ ]
 }
