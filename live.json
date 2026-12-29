@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T03:27:00+09:00",
+ "updated": "2026-12-30T03:30:00+09:00",
  "items": [
   {
    "name": "가천대",
@@ -47,17 +47,6 @@
    "checked": "2026-12-30T03:15:00+09:00"
   },
   {
-   "name": "부산외대",
-   "campus": "부산",
-   "date": "2026-12-29 17:00",
-   "video": "HQh1Bs1NNOc",
-   "state": "live",
-   "start": "2026-12-29T17:19:21+09:00",
-   "channel": "부산외국어대학교 방송국 BFBS",
-   "embed": true,
-   "checked": "2026-12-30T03:18:00+09:00"
-  },
-  {
    "name": "인하대",
    "campus": "인천",
    "date": "2026-12-29 18:00",
@@ -78,28 +67,6 @@
    "channel": "제주대학교 교육방송 JEBS",
    "embed": true,
    "checked": "2026-12-30T01:51:00+09:00"
-  },
-  {
-   "name": "충북대",
-   "campus": "",
-   "date": "2026-12-29 16:00",
-   "video": "IMrauc_IAk4",
-   "state": "live",
-   "start": "2026-12-29T15:22:58+09:00",
-   "channel": "충북대학교 교육방송국 CUBS",
-   "embed": true,
-   "checked": "2026-12-30T03:18:00+09:00"
-  },
-  {
-   "name": "홍익대",
-   "campus": "세종",
-   "date": "2026-12-29 16:00",
-   "video": "1n-hYqLfFmQ",
-   "state": "live",
-   "start": "2026-12-29T16:01:54+09:00",
-   "channel": "HBN 홍익대학교 교육방송국",
-   "embed": true,
-   "checked": "2026-12-30T03:18:00+09:00"
   }
  ]
 }
