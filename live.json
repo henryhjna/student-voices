@@ -1,18 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-30T00:24:01+09:00",
+ "updated": "2026-12-30T00:27:01+09:00",
  "items": [
-  {
-   "name": "UNIST",
-   "campus": "",
-   "date": "2026-12-29 20:00",
-   "video": "WQ1hXlXhOn0",
-   "state": "replay",
-   "start": "2026-12-29T19:03:57+09:00",
-   "channel": "UNIST 방송국 UNISTATION",
-   "embed": true,
-   "checked": "2026-12-29T22:24:00+09:00"
-  },
   {
    "name": "가톨릭대",
    "campus": "",
@@ -47,50 +36,6 @@
    "checked": "2026-12-30T00:18:00+09:00"
   },
   {
-   "name": "국민대",
-   "campus": "서울",
-   "date": "2026-12-29 18:00",
-   "video": "_-JZ9LiMhSo",
-   "state": "live",
-   "start": "2026-12-29T21:00:30+09:00",
-   "channel": "국민대학교 북악방송국 BBS",
-   "embed": false,
-   "checked": "2026-12-30T00:15:00+09:00"
-  },
-  {
-   "name": "명지대",
-   "campus": "인문",
-   "date": "2026-12-29 18:00",
-   "video": "D_i2uNUhheA",
-   "state": "replay",
-   "start": "2026-12-29T18:10:37+09:00",
-   "channel": "명지대학교방송국",
-   "embed": true,
-   "checked": "2026-12-29T22:24:00+09:00"
-  },
-  {
-   "name": "부산외대",
-   "campus": "부산",
-   "date": "2026-12-29 17:00",
-   "video": "HQh1Bs1NNOc",
-   "state": "live",
-   "start": "2026-12-29T17:19:21+09:00",
-   "channel": "부산외국어대학교 방송국 BFBS",
-   "embed": true,
-   "checked": "2026-12-30T00:15:00+09:00"
-  },
-  {
-   "name": "신한대",
-   "campus": "의정부",
-   "date": "2026-12-29 17:00",
-   "video": "un7z65Rerx4",
-   "state": "live",
-   "start": "2026-12-29T17:07:09+09:00",
-   "channel": "신한대학교 총학생회",
-   "embed": true,
-   "checked": "2026-12-30T00:15:00+09:00"
-  },
-  {
    "name": "울산대",
    "campus": "울산",
    "date": "2026-12-29 15:00",
@@ -102,17 +47,6 @@
    "checked": "2026-12-29T23:45:00+09:00"
   },
   {
-   "name": "인하대",
-   "campus": "인천",
-   "date": "2026-12-29 18:00",
-   "video": "QhDMgMX8xLc",
-   "state": "live",
-   "start": "2026-12-29T18:31:36+09:00",
-   "channel": "인하대학교방송국 IBS",
-   "embed": true,
-   "checked": "2026-12-30T00:15:00+09:00"
-  },
-  {
    "name": "제주대",
    "campus": "아라 · 3차",
    "date": "2026-12-29 18:00",
@@ -122,17 +56,6 @@
    "channel": "제주대학교 교육방송 JEBS",
    "embed": true,
    "checked": "2026-12-30T00:18:00+09:00"
-  },
-  {
-   "name": "진주교대",
-   "campus": "",
-   "date": "2026-12-29 18:00",
-   "video": "pFuh8QU4hq4",
-   "state": "live",
-   "start": "2026-12-29T17:05:16+09:00",
-   "channel": "진주교대 교육방송국 JBS",
-   "embed": true,
-   "checked": "2026-12-30T00:15:00+09:00"
   },
   {
    "name": "충남대",
