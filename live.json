@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T14:12:00+09:00",
+ "updated": "2026-12-29T14:15:01+09:00",
  "items": [
   {
    "name": "계명대",
@@ -11,7 +11,7 @@
    "start": "2026-12-29T13:32:30+09:00",
    "channel": "계명대학교 교육방송국 KMBS",
    "embed": true,
-   "checked": "2026-12-29T14:09:00+09:00"
+   "checked": "2026-12-29T14:15:00+09:00"
   },
   {
    "name": "연세대",
@@ -34,6 +34,28 @@
    "channel": "UBC 뉴스",
    "embed": true,
    "checked": "2026-12-29T14:09:00+09:00"
+  },
+  {
+   "name": "충북대",
+   "campus": "",
+   "date": "2026-12-29 16:00",
+   "video": "Iho6cM10DCc",
+   "state": "scheduled",
+   "start": "2026-12-29T16:00:00+09:00",
+   "channel": "MBC충북NEWS",
+   "embed": true,
+   "checked": "2026-12-29T14:15:00+09:00"
+  },
+  {
+   "name": "홍익대",
+   "campus": "세종",
+   "date": "2026-12-29 16:00",
+   "video": "EIdLwL_FBmo",
+   "state": "scheduled",
+   "start": "2026-12-29T16:00:00+09:00",
+   "channel": "HBN 홍익대학교 교육방송국",
+   "embed": true,
+   "checked": "2026-12-29T14:15:00+09:00"
   }
  ]
 }
