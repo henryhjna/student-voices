@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://henryhjna.github.io/student-voices/</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/ajou-20261223.html</loc>
@@ -598,7 +598,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/calendar.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-0047004900530054002d.html</loc>
@@ -669,6 +669,10 @@
     <lastmod>2026-12-30T22:02:58+09:00</lastmod>
   </url>
   <url>
+    <loc>https://henryhjna.github.io/student-voices/share/campus-c744c9c0b300002d.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-c7a5c2e0b300002d.html</loc>
     <lastmod>2026-12-31T16:04:44+09:00</lastmod>
   </url>
@@ -679,6 +683,10 @@
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-c911c559b300002db2e4be48ce58.html</loc>
     <lastmod>2026-12-28T12:00:36+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/campus-d3c9d0ddb300002dd3c9d0dd.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/campus-d3ecc2a4d14d002db300d559c6d0.html</loc>
@@ -2930,7 +2938,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/cnu-20261229.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/cnu-20261229-MBc6DWjpgC08112.html</loc>
@@ -8026,7 +8034,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/gknu-20261229.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/gknu-20261229-MH52u15fKYuY10315.html</loc>
@@ -8305,8 +8313,12 @@
     <lastmod>2026-12-31T12:09:31+09:00</lastmod>
   </url>
   <url>
+    <loc>https://henryhjna.github.io/student-voices/share/gknu-20261229-MH52u15fKYuY24883.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
     <loc>https://henryhjna.github.io/student-voices/share/gknu-20261229-MH52u15fKYuY24896.html</loc>
-    <lastmod>2026-12-31T04:04:29+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/gknu-20261229-MH52u15fKYuY25047.html</loc>
@@ -8538,7 +8550,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug1015.html</loc>
@@ -8550,11 +8562,15 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14141.html</loc>
-    <lastmod>2026-12-31T08:05:03+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14200.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14220.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14294.html</loc>
@@ -8562,15 +8578,19 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14334.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
-    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14464.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14471.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14485.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14615.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug14814.html</loc>
@@ -8630,35 +8650,39 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18071.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18119.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18172.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18238.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18313.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18344.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18384.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18415.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18432.html</loc>
-    <lastmod>2026-12-29T13:06:25+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-M4Epuamouuug18522.html</loc>
@@ -9498,15 +9522,39 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE41872.html</loc>
-    <lastmod>2026-12-30T10:03:59+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42416.html</loc>
-    <lastmod>2026-12-30T10:03:59+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42466.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42527.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42556.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42596.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42799.html</loc>
-    <lastmod>2026-12-30T10:03:59+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42828.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE42861.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/hallym-20261228-MSqcpqRhjtzE443.html</loc>
@@ -15550,7 +15598,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-F01.html</loc>
@@ -16754,7 +16802,39 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE15384.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE15646.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE15727.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE15752.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE15891.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE16089.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE19526.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE19541.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE19567.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE19595.html</loc>
@@ -17023,6 +17103,58 @@
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE29547.html</loc>
     <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE29583.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE29624.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE29669.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE29733.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31028.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31104.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31124.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31216.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31264.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31340.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31384.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31472.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31498.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/jeju-20261223-MwWGmZbgqnmE31577.html</loc>
@@ -25198,7 +25330,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/kongju-20261230.html</loc>
-    <lastmod>2026-12-31T02:09:21+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/konkuk-20261223.html</loc>
@@ -34158,7 +34290,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/records.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sch-20261230.html</loc>
@@ -34170,7 +34302,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228.html</loc>
-    <lastmod>2026-12-30T18:03:05+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI10166.html</loc>
@@ -34398,23 +34530,31 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16204.html</loc>
-    <lastmod>2026-12-30T04:05:14+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
-    <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16361.html</loc>
-    <lastmod>2026-12-30T04:05:14+09:00</lastmod>
+    <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16378.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
-    <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16536.html</loc>
-    <lastmod>2026-12-30T04:05:14+09:00</lastmod>
+    <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16406.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16543.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16728.html</loc>
-    <lastmod>2026-12-30T18:03:05+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
+  </url>
+  <url>
+    <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16817.html</loc>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16933.html</loc>
-    <lastmod>2026-12-30T18:03:05+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sejong-seoul-20261228-MgOZ3oCi6rdI16964.html</loc>
@@ -35066,7 +35206,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/skku-20261223.html</loc>
-    <lastmod>2027-01-01T04:07:21+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/skku-20261223-F01.html</loc>
@@ -38210,7 +38350,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/snue-20261229-MgVVEDd2IQzY16571.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/snue-20261229-MgVVEDd2IQzY17044.html</loc>
@@ -39426,7 +39566,7 @@
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/sources.html</loc>
-    <lastmod>2027-01-01T14:06:06+09:00</lastmod>
+    <lastmod>2027-01-01T16:06:41+09:00</lastmod>
   </url>
   <url>
     <loc>https://henryhjna.github.io/student-voices/share/suwon-20261230.html</loc>
